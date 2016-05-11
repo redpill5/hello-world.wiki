@@ -1,6 +1,6 @@
 ## Objectives
 
-1. fsdfas obj1 because [XXCC](XXCC)
+1. fsdfas obj1 because [XXCC](#XXCC)
 
 
 ## Issues
